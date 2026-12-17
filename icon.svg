@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="스터디 코치 앱 아이콘">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d4ed8"/>
+      <stop offset="0.48" stop-color="#4f46e5"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="drop" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dbeafe"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.2" cy="0.1" r="0.9">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="112" fill="url(#glow)"/>
+  <path d="M256 100 C 256 100 361 203 361 203 A 150 150 0 1 1 151 203 Z" fill="url(#drop)"/>
+  <ellipse cx="214" cy="268" rx="26" ry="34" fill="#ffffff" opacity="0.75"/>
+  <circle cx="219" cy="316" r="15" fill="#312e81"/>
+  <circle cx="293" cy="316" r="15" fill="#312e81"/>
+  <circle cx="214" cy="311" r="5" fill="#ffffff"/>
+  <circle cx="288" cy="311" r="5" fill="#ffffff"/>
+  <path d="M232 350 Q256 372 280 350" stroke="#312e81" stroke-width="12" fill="none" stroke-linecap="round"/>
+</svg>
