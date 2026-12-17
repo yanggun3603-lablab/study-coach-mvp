@@ -1,7 +1,7 @@
-/* Study Coach MVP — minimal offline cache.
+/* 말로이 스터디 코치 — minimal offline cache (v2: 도장 달력/마스코트 개편).
    Network-first for the app shell so a new deploy shows up, cache as a fallback. */
-var CACHE = 'study-coach-v1';
-var ASSETS = ['./', './index.html', './manifest.json', './icon.svg', './icon-180.png', './icon-192.png', './icon-512.png'];
+var CACHE = 'study-coach-v2';
+var ASSETS = ['./', './index.html', './manifest.json', './icon.svg', './icon-180.png', './icon-192.png', './icon-512.png', './mascot.png'];
 
 self.addEventListener('install', function (event) {
   event.waitUntil(

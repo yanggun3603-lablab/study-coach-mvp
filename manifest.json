@@ -1,7 +1,7 @@
 {
-  "name": "스터디 코치 — 오늘의 공부 기록",
+  "name": "말로이 스터디 코치 — 오늘의 공부 도장",
   "short_name": "스터디 코치",
-  "description": "선생님·부모님과 학생이 함께 쓰는 공부 기록 코치. 집중 타이머와 물방울 리워드로 오늘의 학습을 기록해요.",
+  "description": "선생님·부모님과 학생이 함께 쓰는 공부 기록 코치. 오늘의 과제를 마치면 달력에 도장이 찍히고 연속 학습 배지가 쌓여요.",
   "lang": "ko",
   "dir": "ltr",
   "start_url": "./",
@@ -10,8 +10,8 @@
   "display": "standalone",
   "display_override": ["standalone", "minimal-ui", "browser"],
   "orientation": "portrait",
-  "background_color": "#f2f6fd",
-  "theme_color": "#4f46e5",
+  "background_color": "#f5f8fd",
+  "theme_color": "#1e3a8a",
   "categories": ["education", "productivity"],
   "icons": [
     { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
