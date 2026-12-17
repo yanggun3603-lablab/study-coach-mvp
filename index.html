@@ -1160,7 +1160,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--brand2);
       host.innerHTML = '<div class="htop"><div class="htext">'
         + '<div class="hk">오늘 바로 할 학습</div>'
         + '<h2>오늘 미션 완료 <span class="hstar">⭐</span></h2>'
-        + '<div class="hmeta">' + tasks.length + '개 과제 모두 완료 · ' + fmtHM(day.focusSec) + '</div></div>'
+        + '<div class="hmeta">과제 ' + tasks.length + '개 완료 · ' + fmtHM(day.focusSec) + '</div></div>'
         + '<div class="hmask"><img src="mascot.png" alt="말로이"><span class="say">도장 완료!</span></div></div>'
         + '<div class="hdone">' + lv.icon + ' ' + esc(lv.label) + ' · ' + streak + '일 연속'
         +   (lv.next ? ' → ' + esc(lv.next) : '') + '</div>'
