@@ -178,6 +178,13 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:#a5b4fc;box-sh
 .quick button{font-size:11.5px;font-weight:800;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:9px;padding:7px 9px;cursor:pointer;transition:.15s}
 .quick button:hover{color:var(--indigo-d);border-color:#c7d2fe;background:#eef2ff}
 .assign .hint{font-size:11px;color:var(--muted)}
+@media(max-width:359px){
+  .panel{padding:13px}
+  .panel-head h3{font-size:13px}
+  .assign .row{flex-wrap:wrap}
+  .quick{margin-left:0;width:100%;flex-wrap:wrap}
+  .seg-btn{font-size:12.5px}
+}
 .block{width:100%}
 
 .btn{
@@ -350,7 +357,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:#a5b4fc;box-sh
       <div class="panel">
         <div class="panel-head">
           <h3>최근 7일 공부 시간</h3>
-          <label class="goal-edit">하루 목표
+          <label class="goal-edit">목표
             <input id="goalInput" type="number" min="10" max="600" step="10" value="120" inputmode="numeric" aria-label="하루 목표 시간(분)">
             분
           </label>
